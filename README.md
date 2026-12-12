@@ -82,7 +82,7 @@ Add your 2FA accounts through a QR image, an `otpauth://` link, or manual setup.
 **Requirements:** Python 3.9+ and a Telegram bot token from [@BotFather](https://t.me/BotFather).
 
 ```bash
-git clone https://github.com/YO4RU/REPOSITORY.git
+git clone https://github.com/YO4RU/TG-AUTHENTICATOR.git
 cd REPOSITORY
 python -m pip install pyTelegramBotAPI pyotp cryptography Pillow numpy
 ```

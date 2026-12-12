@@ -195,7 +195,9 @@ This is an independent project and is not affiliated with Google, Microsoft, Tel
 
 ## / LICENSE
 
-No license file was included with the supplied source files. Add a `LICENSE` file before granting others explicit permission to reuse, modify, or distribute this project.
+This project is licensed under the [MIT License](https://github.com/YO4RU/TG-AUTHENTICATOR/blob/main/LICENSE).
+
+You are free to use, modify, distribute, and sublicense this software, subject to the terms of the MIT License.
 
 ---
 
